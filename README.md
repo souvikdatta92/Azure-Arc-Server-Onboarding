@@ -40,3 +40,7 @@ Real run: the same command without `-WhatIf`. To list the Arc machines afterward
 
 - Azure Monitor alert for low disk space on Arc-enabled servers
 - Onboarding at scale with Group Policy or Intune
+
+## Status
+
+These scripts follow Microsoft's documented Azure Arc onboarding method but have not yet been tested end to end. Run them with `-WhatIf` and try them on a non-production machine first.
