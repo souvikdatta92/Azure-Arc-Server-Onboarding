@@ -1,0 +1,18 @@
+﻿# Credentials and secrets
+*.pfx
+*.pem
+*.key
+*.env
+*.secret
+sp-credentials*
+secrets/
+
+# Logs and exports
+*.log
+exports/
+output/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
